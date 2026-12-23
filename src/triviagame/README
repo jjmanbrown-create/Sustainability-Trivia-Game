@@ -1,0 +1,14 @@
+The application is ran by using the "main" class.
+This class acts as the driver class for the game
+modes, Single Player and Time Based. The required
+Java/JavaFX set up is Eclipse IDE for Java developers
+2025-12 or higher. Also requires JDK 2025 for JavaFX.
+Your selected difficulty for Single Player will determine
+how many lives you have at the beginning of each game. For
+Time Based it will determine how much time you have at
+the beginning of each game. ENUM is used to create these
+difficulty types and are accessed by the single player
+and time based game modes. Data files such as the leaderboard are stored in the 
+TriviaGame folder. (Unique feature) Lastly, the visual 
+progress indicator in game is represented by how many questions
+have been answered at the top of the screen.

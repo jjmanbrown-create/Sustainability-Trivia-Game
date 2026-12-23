@@ -1,0 +1,25 @@
+AI Usage documentation:
+
+The large language models used for this project
+were ChatGPT and Google Gemini. We used AI primarily
+for coming up with the overall look of the game. We also
+used AI for determining what would be the most effective
+structure for our classes and objects in game. Used AI
+to enhance learning on Animation Timer and how we may 
+implement it into our game.
+
+Prompt ex:
+- "Create arcade like Tommie Cat png I can download."
+- "Should player movement within the map and interaction
+with other objects be done inside separate classes?"
+- "How should we handle cars changing directions at
+different intersections."
+
+Suggestions to AI:
+- We suggested making the player and enemy objects separated
+from the single player and time based game classes.
+- We also suggested creating an enum for difficulty so 
+this could be used throughout the project to modify
+different factors in game such as player lives, time,
+and more.
+- We learned more about animation timer and it's various uses.
